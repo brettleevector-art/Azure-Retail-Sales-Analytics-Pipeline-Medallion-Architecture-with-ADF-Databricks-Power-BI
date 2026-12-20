@@ -1,0 +1,77 @@
+{
+  "name": "Retail Intelligence \u2014 Swiss Minimal",
+  "dataColors": [
+    "#23483B",
+    "#A7B5A9",
+    "#B69A69",
+    "#718276",
+    "#C7CBBF",
+    "#53645A",
+    "#9A8060",
+    "#B5C2B6"
+  ],
+  "background": "#F4F3EE",
+  "foreground": "#202823",
+  "tableAccent": "#23483B",
+  "good": "#64856E",
+  "neutral": "#B69A69",
+  "bad": "#A85D52",
+  "maximum": "#23483B",
+  "center": "#A7B5A9",
+  "minimum": "#E7E8E1",
+  "null": "#D5D8D0",
+  "textClasses": {
+    "callout": {
+      "fontFace": "Aptos Display",
+      "fontSize": 30,
+      "color": "#202823"
+    },
+    "title": {
+      "fontFace": "Aptos Display",
+      "fontSize": 13,
+      "color": "#202823"
+    },
+    "header": {
+      "fontFace": "Aptos",
+      "fontSize": 11,
+      "color": "#23483B"
+    },
+    "label": {
+      "fontFace": "Aptos",
+      "fontSize": 10,
+      "color": "#66746B"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "title": [
+          {
+            "fontFace": "Aptos Display",
+            "fontSize": 12,
+            "color": {
+              "solid": {
+                "color": "#202823"
+              }
+            }
+          }
+        ],
+        "background": [
+          {
+            "show": false
+          }
+        ],
+        "border": [
+          {
+            "show": false
+          }
+        ],
+        "visualHeader": [
+          {
+            "show": false
+          }
+        ]
+      }
+    }
+  }
+}
